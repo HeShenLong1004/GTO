@@ -1,0 +1,15 @@
+# GTO Solver Project Requirements
+# 适用于 RTX 4090 (24GB VRAM)
+
+# 核心依赖
+numpy>=1.24.0
+torch>=2.0.0          # CUDA 支持: pip install torch --index-url https://download.pytorch.org/whl/cu118
+
+# 可选 (用于更高效的数组操作)
+# cupy-cuda11x>=12.0.0  # 如果使用 CuPy 版本 CFR
+
+# 绘图和分析
+matplotlib>=3.7.0
+
+# 进度条
+tqdm>=4.65.0
